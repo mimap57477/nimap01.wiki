@@ -67,8 +67,6 @@ curl -X POST \
 
 實務操作時應建立分級警報機制，將指標分為緊急(立即介入)、警告(觀察追蹤)、資訊(趨勢記錄)三個等級。同時建議每季進行故障注入測試，驗證監控系統與保護機制的有效性。[^1][^2]
 
-<div style="text-align: center">⁂</div>
-
 [^1]: https://docs.aws.amazon.com/zh_tw/AmazonECS/latest/developerguide/monitoring-automated-manual.html
 
 [^2]: https://docs.aws.amazon.com/zh_tw/AmazonECS/latest/developerguide/task-scale-in-protection.html
