@@ -1,4 +1,4 @@
-在 AWS CloudWatch 中，你可以透過**指標、警示 (Alarm) 和機器學習 (Anomaly Detection)** 來預測你的網路商店服務即將滿載，並發出告警。以下是具體步驟：
+在 AWS CloudWatch 中透過**指標、警示 (Alarm) 和機器學習 (Anomaly Detection)** 來預測網路服務即將滿載，並發出告警。以下是具體步驟：
 
 ---
 
